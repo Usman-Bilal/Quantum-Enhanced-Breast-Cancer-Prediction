@@ -1,4 +1,7 @@
-# Breast Scan Classifier Backend
+# # Quantum Enhanced Breast Cancer Prediction
+
+An AI-powered breast cancer classification system that combines Deep Learning and Quantum Machine Learning concepts to classify breast cancer images as  8 types of Benign or Malignant.
+
 
 FastAPI service with PyTorch deep learning model for breast cancer scan classification.
 
